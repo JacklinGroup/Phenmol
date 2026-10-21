@@ -1,0 +1,8 @@
+torch==2.8.0
+numpy==2.3.2
+PyYAML==6.0.2
+tqdm==4.66.2
+pandas==3.0.2
+rdkit==2026.3.1
+scikit-learn==1.8.0
+transformers==5.5.4

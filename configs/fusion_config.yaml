@@ -1,0 +1,35 @@
+# Dataset settings
+data:
+  # Aggregated Cell Painting feature vector for each molecule.
+  image_feature_path: "data/features/image_embeddings_permol.npz"
+  # Molecule metadata aligned row-wise with the image feature matrix.
+  molecule_path: "data/cellpainting-all-imgpermol.csv"
+  batch_size: 64
+  num_workers: 16
+
+model:
+  feature_disentangle: true
+  hidden_dim: 512
+
+  prediction:
+    task_type: "multilabel_classification"
+    num_classes: 270
+    hidden_dim: 512
+
+  bi_attention:
+    hidden_dim: 512
+    num_heads: 8
+    num_layers: 2
+    intermediate_dim: 1024
+    dropout: 0.1
+
+  itm:
+    enable: true
+    loss_weight: 2.0
+
+train:
+  epochs: 250
+  learning_rate: 4e-4
+  weight_decay: 0.01
+  warmup_epochs: 5
+  patience: 10

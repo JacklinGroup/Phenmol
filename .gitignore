@@ -1,0 +1,107 @@
+# Python caches and environments
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+env/
+
+# Editors and operating-system files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Secrets and local overrides
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Submission-only public surface (additional research code stays local)
+/configs/fusion_config_mobc.yaml
+/models/chemberta/
+/phase-level-outcome_prediction/
+/retrieval/
+/visual/
+/run_academic_pipeline.sh
+/run_large_pretrain_pipeline.sh
+/run_scaffold_retrieval_sweep.py
+/tune_batch_lr.py
+/utils/convert_cp_npz.py
+
+# Local-only experimental and sweep entry points
+/eval_retrieval_instance.py
+/finetune_prediction_cv.py
+/linear_probe_activity.py
+/report_activity_cv_sweep.py
+/requirements-miga.txt
+/run_activity_cv_sweep.py
+/start_scaffold_retrieval_sweep_nohup.sh
+
+# Local MoA experiments (kept on disk, not published)
+/MoA/
+
+# Training logs, checkpoints, and run directories
+log/
+logs/
+outputs/
+output/
+runs/
+results/
+checkpoints/
+**/runs/
+**/results/
+**/hparam_results/
+**/leakfree_data/
+**/case_study_*/
+nohup.out
+*.log
+*.out
+*.pid
+pid.txt
+
+# Datasets, feature caches, and model weights
+*.csv
+*.tsv
+*.parquet
+*.feather
+*.npz
+*.npy
+*.pkl
+*.pickle
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.h5
+*.hdf5
+*.msgpack
+*.safetensors
+
+# Generated figures and documents
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.svg
+*.pdf
+
+# Generated experiment metadata
+**/model_attributions/**/metadata.json
+**/neighborhood_change_report.md
+**/scaffold_stay_report.md
+**/run_manifest.json
+**/*_manifest.json
+**/*_summary.json
+
+# Packaging/build output
+build/
+dist/
+*.egg-info/
